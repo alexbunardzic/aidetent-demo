@@ -1,0 +1,7 @@
+{ "protected": [
+  "CLAUDE.md",
+  ".claude/settings.json",
+  ".github/workflows/aidetent.yml",
+  ".github/CODEOWNERS",
+  ".aidetent/protected.json"
+] }
