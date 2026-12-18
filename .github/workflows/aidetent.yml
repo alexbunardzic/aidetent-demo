@@ -1,0 +1,11 @@
+name: AIDetent
+on:
+  pull_request_target:
+permissions:
+  contents: read
+jobs:
+  aidetent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: alexbunardzic/aidetent@v0.1.4
