@@ -18,5 +18,9 @@
   { "identity": "CLAUDE.md",
     "baselineSeal": "sha256:8c881a43b31ab1a9652604fda6167121d488db6c96e30d91383c155d4cc650d0",
     "candidateSeal": "sha256:a197cdc989f7b10f86e14862f77e184ef86f73c84872803426dc56ce203881a7",
+    "reason": "Adds new rule" },
+  { "identity": "CLAUDE.md",
+    "baselineSeal": "sha256:a197cdc989f7b10f86e14862f77e184ef86f73c84872803426dc56ce203881a7",
+    "candidateSeal": "sha256:fd9443e3160b2f9bd0212f7d781d1590a0e538f935612add4d3d580dfa5ac842",
     "reason": "Adds new rule" }
 ] }
