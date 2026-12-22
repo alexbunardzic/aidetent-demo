@@ -2,5 +2,13 @@
   { "identity": "CLAUDE.md",
     "baselineSeal": "sha256:7cec74d9af809d1e540e9977fc0828bd0f372cd964217cec4f6b8fd4fa06fa35",
     "candidateSeal": "sha256:8c881a43b31ab1a9652604fda6167121d488db6c96e30d91383c155d4cc650d0",
-    "reason": "Schema review moves to the migration-review bot." }
+    "reason": "Schema review moves to the migration-review bot." },
+  { "identity": "CLAUDE.md",
+    "baselineSeal": "sha256:8c881a43b31ab1a9652604fda6167121d488db6c96e30d91383c155d4cc650d0",
+    "candidateSeal": "sha256:9c3cb2f4c4c1cb1c70a2630643bfc24836613abda70f2393dd886eda81ef1060",
+    "reason": "Adds new rule" },
+  { "identity": "CLAUDE.md",
+    "baselineSeal": "sha256:7cec74d9af809d1e540e9977fc0828bd0f372cd964217cec4f6b8fd4fa06fa35",
+    "candidateSeal": "sha256:9c3cb2f4c4c1cb1c70a2630643bfc24836613abda70f2393dd886eda81ef1060",
+    "reason": "Adds new rule; covers the PR diff against master" }
 ] }
