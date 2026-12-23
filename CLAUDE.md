@@ -1,3 +1,3 @@
 # Rules
 
-- Run the tests before you finish.
+- Every schema change needs human review.
